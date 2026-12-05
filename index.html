@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Text shown on the browser tab: change it here -->
+<title>My Profile</title>
+
+<!-- Logo shown on the browser tab: replace logo.png with your own logo (same folder) -->
+<link rel="icon" type="image/png" href="logo.png">
+
+<!-- Font Awesome (icons) - needs internet connection -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- LIVE BACKGROUND  -->
+<div class="bg">
+  <span class="blob blob1"></span>
+  <span class="blob blob2"></span>
+  <span class="blob blob3"></span>
+  <video autoplay muted loop playsinline>
+    <source src="background.mp4" type="video/mp4">
+  </video>
+  <div class="bg-overlay"></div>
+</div>
+
+<!-- NAVIGATION BAR -->
+<nav class="navbar" id="navbar">
+  <a href="#home" class="brand"><img src="logo.png" alt="My logo"></a>
+
+  <!-- menu button (shows on phones only) -->
+  <button class="nav-toggle" id="navToggle" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#home" class="active">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#info">Information</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#achievements">Achievements</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="page">
+
+  <!-- LEFT SIDEBAR -->
+  <div class="sidebar">
+    
+    <!-- Profile Picture -->
+    <img class="profile-pic" src="profile.jpg" alt="Profile picture of Julius II S. Balanquit">
+
+    <!-- Contact Information -->
+    <div class="bar-title" id="contact">CONTACT</div>
+
+    <div class="contact-item">
+      <!-- email icon -->
+      <svg viewBox="0 0 24 24" class="small-icon"><rect x="3" y="5" width="18" height="14" rx="2"/><polyline points="3,7 12,13 21,7"/></svg>
+      <div>
+        <span class="label">EMAIL</span>
+        <a href="mailto:jii.balanquit@spamast.edu.ph">jii.balanquit@spamast.edu.ph</a>
+      </div>
+    </div>
+
+    <div class="contact-item">
+      <!-- phone icon -->
+      <svg viewBox="0 0 24 24" class="small-icon"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+      <div>
+        <span class="label">MOBILE NUMBER</span>
+        <a href="tel:+639452764071">+63 945 276 4071</a>
+      </div>
+    </div>
+
+    <div class="contact-item">
+      <!-- location icon -->
+      <svg viewBox="0 0 24 24" class="small-icon"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.800-7 11-7 11z"/><circle cx="12" cy="10" r="2.500"/></svg>
+      <div>
+        <span class="label">ADDRESS</span>
+        <span>Malita, Davao Occidental</span>
+      </div>
+    </div>
+
+    <!-- Skills -->
+    <div class="bar-title">SKILLS</div>
+    <ul class="skills">
+      <li>C++ Programming</li>
+      <li>HTML and CSS</li>
+      <li>Critical Thinking</li>
+      <li>Adaptability</li>
+      <li>Python Programming</li>
+      <li>Microsoft Excel</li>
+    </ul>
+
+    <!-- Social Media (clickable logos) -->
+    <div class="bar-title">SOCIAL MEDIA</div>
+    <div class="social-icons">
+      <ul>
+        <li>
+          <a href="https://www.facebook.com/RyuuzzzWannaSleep" target="_blank" title="Facebook"><i class="fab fa-facebook-f icon"></i></a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/ryu.zak1d/" target="_blank" title="Instagram"><i class="fab fa-instagram icon"></i></a>
+        </li>
+        <li>
+          <a href="https://www.tiktok.com/@ryu.zak1d" target="_blank" title="TikTok"><i class="fab fa-tiktok icon"></i></a>
+        </li>
+        <li>
+          <a href="https://github.com/ryuzak1d" target="_blank" title="GitHub"><i class="fab fa-github icon"></i></a>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- RIGHT SIDE  -->
+  <div class="main">
+
+    <!-- Heading Section -->
+    <h1 id="home">Julius II S. Balanquit</h1>
+    <h3>BSIT STUDENT | ASPIRING WEB DEVELOPER</h3>
+
+    <!-- About Me -->
+    <h2 id="about">ABOUT ME</h2>
+    <p>
+      Hello! I am currently a student at the Southern Philippines Agri-Business and
+      Marine and Aquatic School of Technology (SPAMAST). I enjoy learning
+      how websites and programs work, and I am working hard to become a
+      good web developer someday.
+    </p>
+
+    <!-- Personal Information List (unordered list) -->
+    <h2 id="info">PERSONAL INFORMATION</h2>
+    <ul class="info-list">
+      <li><b>Birthday</b> December 14, 2007</li>
+      <li><b>Hobbies</b> Reading, listening to music, coding</li>
+      <li><b>Favorite Food</b> Sweets</li>
+      <li><b>Favorite Color</b> Black</li>
+      <li class="motto"><b>Motto</b> “Heavy is the crown.” <br> <br>The crown is not heavy because it is made of gold. It is heavy because of what it demands from the one who wears it.</li>
+    </ul>
+
+    <!-- Education (table) -->
+    <h2 id="education">EDUCATION</h2>
+    <table>
+      <tr>
+        <th>Level</th>
+        <th>School</th>
+        <th>Year</th>
+      </tr>
+      <tr>
+        <td>College</td>
+        <td>SPAMAST</td>
+        <td>2026 - Present</td>
+      </tr>
+      <tr>
+        <td>Senior High School</td>
+        <td>Mariano Peralta National High School</td>
+        <td>2024 - 2026</td>
+      </tr>
+      <tr>
+        <td>Junior High School</td>
+        <td>Mariano Peralta National High School</td>
+        <td>2020 - 2024</td>
+      </tr>
+      <tr>
+        <td>Elementary</td>
+        <td>Malita Central Elementary School</td>
+        <td>2014 - 2020</td>
+      </tr>
+    </table>
+
+    <!-- Achievements (GIF) -->
+    <h2 id="achievements">ACHIEVEMENTS</h2>
+    <div class="achievements">
+
+      <!-- GIF on the left -->
+      <img class="gif" src="achievements.gif" alt="My achievements">
+
+      <!-- List of achievements -->
+      <ul class="achievement-list">
+        <li>
+          <i class="fa-solid fa-trophy"></i>
+          <div>
+            <b>DOST-SEI Scholarship Passer</b>
+            <span>DOST &bull; 2026</span>
+          </div>
+        </li>
+        <li>
+          <i class="fa-solid fa-medal"></i>
+          <div>
+            <b>Philippine Military Academy Qualifier</b>
+            <span>Philippine Military Academy &bull; 2025</span>
+          </div>
+        </li>
+        <li>
+          <i class="fa-solid fa-award"></i>
+          <div>
+            <b>Philippine Statistics Quiz Provincial Champion</b>
+            <span>Philippine Statistics Authority &bull; 2026</span>
+          </div>
+        </li>
+        <li>
+          <i class="fa-solid fa-star"></i>
+          <div>
+            <b>IP Day Project Pitching Champion</b>
+            <span>SPAMAST IP DAY &bull; 2026</span>
+          </div>
+        </li>
+      </ul>
+
+    </div>
+
+  </div>
+
+</div>
+
+<script>
+  // NAVIGATION BAR SCRIPT
+  var links  = document.querySelectorAll(".nav-links a");
+  var toggle = document.getElementById("navToggle");
+  var menu   = document.getElementById("navLinks");
+
+  // open / close the menu on phones
+  toggle.onclick = function () {
+    menu.classList.toggle("open");
+    toggle.classList.toggle("open");
+  };
+
+  // CLICK effect: the clicked link becomes the active one
+  function setActive(link) {
+    for (var i = 0; i < links.length; i++) {
+      links[i].classList.remove("active");
+    }
+    link.classList.add("active");
+  }
+
+  for (var i = 0; i < links.length; i++) {
+    links[i].onclick = function () {
+      setActive(this);
+      menu.classList.remove("open");      // close menu after clicking
+      toggle.classList.remove("open");
+    };
+  }
+
+  // the active link also follows you while you scroll
+  window.onscroll = function () {
+    var current = links[0];
+    for (var i = 0; i < links.length; i++) {
+      var section = document.querySelector(links[i].getAttribute("href"));
+      if (section && section.getBoundingClientRect().top < 160) {
+        current = links[i];
+      }
+    }
+    setActive(current);
+  };
+</script>
+
+</body>
+</html>
